@@ -1,0 +1,8 @@
+{
+  "name": "vhm-saas-engine",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
